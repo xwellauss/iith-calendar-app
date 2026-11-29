@@ -1,0 +1,760 @@
+[
+    {
+        "code": "LA5180",
+        "name": "Communication Skills: Advanced",
+        "section": "1",
+        "slot": "G",
+        "segment": "1-2",
+        "classroom": "LHC-4",
+        "instructors": "Dr. Shuhita Bhattacherjee, Dr. Anadita Pan, Dr. Srirupa Chatterjee (four sections needed)",
+        "type": "theory",
+        "batches": [
+            "Mtech/MSc AI AM BM BO CC CE CH"
+        ]
+    },
+    {
+        "code": "LA5180",
+        "name": "Communication Skills: Advanced",
+        "section": "2",
+        "slot": "G",
+        "segment": "1-2",
+        "classroom": "LHC-12",
+        "instructors": "Dr. Shuhita Bhattacherjee, Dr. Anadita Pan, Dr. Srirupa Chatterjee (four sections needed)",
+        "type": "theory",
+        "batches": [
+            "Mtech/MSc CS CY DS E&M OE"
+        ]
+    },
+    {
+        "code": "LA5180",
+        "name": "Communication Skills: Advanced",
+        "section": "3",
+        "slot": "G",
+        "segment": "1-2",
+        "classroom": "LHC-14",
+        "instructors": "Dr. Shuhita Bhattacherjee, Dr. Anadita Pan, Dr. Srirupa Chatterjee (four sections needed)",
+        "type": "theory",
+        "batches": [
+            "Mtech/MSc EE ET EW ICMP ISS LA MA MDI SM DES"
+        ]
+    },
+    {
+        "code": "LA5180",
+        "name": "Communication Skills: Advanced",
+        "section": "4",
+        "slot": "G",
+        "segment": "1-2",
+        "classroom": "LHC-6",
+        "instructors": "Dr. Shuhita Bhattacherjee, Dr. Anadita Pan, Dr. Srirupa Chatterjee (four sections needed)",
+        "type": "theory",
+        "batches": [
+            "Mtech/MSc ME MPH MS SMD PB PH QSSD"
+        ]
+    },
+    {
+        "code": "ID1054",
+        "name": "Digital Fabrication",
+        "section": "1",
+        "slot": "X (Wed 4 - 7 pm)",
+        "segment": "1-6",
+        "classroom": "LHC-5",
+        "instructors": "Dr. Anil Agarwal, Dr. Vamsi, Dr. Krishnan",
+        "type": "theory",
+        "batches": [
+            "BTB25",
+            "BMB25",
+            "EPB25",
+            "CEB25",
+            "COB25",
+            "CSB25"
+        ]
+    },
+    {
+        "code": "ID1054",
+        "name": "Digital Fabrication",
+        "section": "2",
+        "slot": "X (Wed 4 - 7 pm)",
+        "segment": "1-6",
+        "classroom": "LHC-5",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "DESB23",
+            "ESB25",
+            "MEB25",
+            "CHB25",
+            "DESB25",
+            "EE_IDTB25"
+        ]
+    },
+    {
+        "code": "MA1150",
+        "name": "Differential Equations",
+        "section": "1",
+        "slot": "P",
+        "segment": "3-4",
+        "classroom": "LHC-6",
+        "instructors": "Dr. Dhriti Sundar Patra, Dr. Jyotirmoy Rana",
+        "type": "theory",
+        "batches": [
+            "AIB25",
+            "MnCB25",
+            "BTB25",
+            "EPB25",
+            "CHB25"
+        ]
+    },
+    {
+        "code": "MA1150",
+        "name": "Differential Equations",
+        "section": "2",
+        "slot": "R",
+        "segment": "3-4",
+        "classroom": "LHC-6",
+        "instructors": "Dr. Dhriti Sundar Patra, Dr. Jyotirmoy Rana",
+        "type": "theory",
+        "batches": [
+            "ESB25",
+            "MEB25",
+            "MSMEB25"
+        ]
+    },
+    {
+        "code": "MA1150",
+        "name": "Differential Equations",
+        "section": "3",
+        "slot": "R",
+        "segment": "3-4",
+        "classroom": "LHC-4",
+        "instructors": "Dr. Dhriti Sundar Patra, Dr. Jyotirmoy Rana",
+        "type": "theory",
+        "batches": [
+            "BMB25",
+            "CEB25",
+            "COB25",
+            "ICB25"
+        ]
+    },
+    {
+        "code": "ID4006",
+        "name": "Ethics and Values",
+        "section": null,
+        "slot": "G",
+        "segment": "3-4",
+        "classroom": "LHC-5",
+        "instructors": "Dr. Indira Jalli",
+        "type": "theory",
+        "batches": [
+            "MEB22",
+            "MSMEB22",
+            "CHB22",
+            "ESB22",
+            "ICB22",
+            "COB22",
+            "DESB22",
+            "EE_IDTB22",
+            "BMB22",
+            "CSB22",
+            "MnCB22",
+            "BTB22",
+            "EPB22",
+            "CEB22",
+            "EEB22",
+            "AIB22"
+        ]
+    },
+    {
+        "code": "MA1140",
+        "name": "Elementary Linear Algebra",
+        "section": "1",
+        "slot": "P",
+        "segment": "1-2",
+        "classroom": "LHC-6",
+        "instructors": "Dr. Aiyappan Srinivasan, Dr. Amit Tripathi",
+        "type": "theory",
+        "batches": [
+            "MnCB25",
+            "BTB25",
+            "EPB25",
+            "CHB25",
+            "MEB25"
+        ]
+    },
+    {
+        "code": "MA1140",
+        "name": "Elementary Linear Algebra",
+        "section": "2",
+        "slot": "R",
+        "segment": "1-2",
+        "classroom": "LHC-6",
+        "instructors": "Dr. Aiyappan Srinivasan, Dr. Amit Tripathi",
+        "type": "theory",
+        "batches": [
+            "BMB25",
+            "CEB25",
+            "COB25",
+            "ICB25",
+            "ESB25",
+            "MSMEB25"
+        ]
+    },
+    {
+        "code": "ID1050/AI1100",
+        "name": "Artificial Intelligence",
+        "section": null,
+        "slot": "A",
+        "segment": "3-4",
+        "classroom": "LHC-5",
+        "instructors": "Dr. Srijith P K",
+        "type": "theory",
+        "batches": [
+            "BMB25",
+            "BTB25",
+            "CEB23",
+            "CHB24",
+            "EPB25",
+            "MSMEB25",
+            "CSB25",
+            "AIB25",
+            "MnCB25",
+            "ESB25",
+            "ICB25"
+        ]
+    },
+    {
+        "code": "MA2140",
+        "name": "Introduction to Statistics",
+        "section": "1",
+        "slot": "B",
+        "segment": "1-2",
+        "classroom": "LHC-12",
+        "instructors": "Dr. Sayantee Jana",
+        "type": "theory",
+        "batches": [
+            "BMB24",
+            "COB24",
+            "EPB24",
+            "ESB24",
+            "EEB24"
+        ]
+    },
+    {
+        "code": "MA2140",
+        "name": "Introduction to Statistics",
+        "section": "2",
+        "slot": "B",
+        "segment": "1-2",
+        "classroom": "LHC-6",
+        "instructors": "Dr. Sayantee Jana",
+        "type": "theory",
+        "batches": [
+            "CEB24",
+            "CSB24",
+            "MEB24"
+        ]
+    },
+    {
+        "code": "CY1031",
+        "name": "Chemistry Laboratory",
+        "section": "1",
+        "slot": "AN2",
+        "segment": "1-6",
+        "classroom": "Chemistry Lab",
+        "instructors": "Dr. Narendra Kurra",
+        "type": "lab",
+        "batches": [
+            "BTB25",
+            "EPB24"
+        ]
+    },
+    {
+        "code": "CY1031",
+        "name": "Chemistry Laboratory",
+        "section": "2",
+        "slot": "AN4",
+        "segment": "1-6",
+        "classroom": "Chemistry Lab",
+        "instructors": "Dr. Narendra Kurra",
+        "type": "lab",
+        "batches": [
+            "MSMEB25",
+            "ICB25"
+        ]
+    },
+    {
+        "code": "CY1031",
+        "name": "Chemistry Laboratory",
+        "section": "3",
+        "slot": "AN1",
+        "segment": "1-6",
+        "classroom": "Chemistry Lab",
+        "instructors": "Dr. Narendra Kurra",
+        "type": "lab",
+        "batches": [
+            "CEB25"
+        ]
+    },
+    {
+        "code": "CY1031",
+        "name": "Chemistry Laboratory",
+        "section": "4",
+        "slot": "AN5",
+        "segment": "1-6",
+        "classroom": "Chemistry Lab",
+        "instructors": "Dr. Narendra Kurra",
+        "type": "lab",
+        "batches": [
+            "CHB25"
+        ]
+    },
+    {
+        "code": "MA2130",
+        "name": "Complex Variables",
+        "section": "1",
+        "slot": "A",
+        "segment": "3-4",
+        "classroom": "LHC-6",
+        "instructors": "Dr. Tanmoy Paul",
+        "type": "theory",
+        "batches": [
+            "CEB24",
+            "COB24",
+            "EEB24"
+        ]
+    },
+    {
+        "code": "MA2130",
+        "name": "Complex Variables",
+        "section": "2",
+        "slot": "A",
+        "segment": "3-4",
+        "classroom": "LHC-4",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "BMB24",
+            "MnCB24",
+            "MEB24",
+            "ESB24"
+        ]
+    },
+    {
+        "code": "ME1020",
+        "name": "Engineering Mechanics",
+        "section": "1",
+        "slot": "B",
+        "segment": "1-6",
+        "classroom": "LHC-4",
+        "instructors": "Dr. Chandra Prakash",
+        "type": "theory",
+        "batches": [
+            "CEB25",
+            "COB25",
+            "BMB25"
+        ]
+    },
+    {
+        "code": "ME1020",
+        "name": "Engineering Mechanics",
+        "section": "2",
+        "slot": "B",
+        "segment": "1-6",
+        "classroom": "LHC-3",
+        "instructors": "Dr. Sayak Banerjee",
+        "type": "theory",
+        "batches": [
+            "MEB25",
+            "ESB25"
+        ]
+    },
+    {
+        "code": "EE1102/EE1100",
+        "name": "Basic of Electrical Engineering",
+        "section": null,
+        "slot": "E",
+        "segment": "1-6",
+        "classroom": "LHC-6",
+        "instructors": "Prof Pradeep Yemula",
+        "type": "theory",
+        "batches": [
+            "CEB25",
+            "CHB24",
+            "CSB25",
+            "MEB24",
+            "ESB25",
+            "MnCB25"
+        ]
+    },
+    {
+        "code": "CS2443",
+        "name": "Algorithms",
+        "section": null,
+        "slot": "P",
+        "segment": "1-6",
+        "classroom": "LHC-14",
+        "instructors": "N R Aravind",
+        "type": "theory",
+        "batches": [
+            "AIB24",
+            "CSB24",
+            "MnCB24",
+            "ESB24"
+        ]
+    },
+    {
+        "code": "EP1031",
+        "name": "Physics Lab",
+        "section": "1",
+        "slot": "AN2",
+        "segment": "1-6",
+        "classroom": "PhyLab",
+        "instructors": "Dr. Arabinda Haldar",
+        "type": "lab",
+        "batches": [
+            "CSB25",
+            "EPB25"
+        ]
+    },
+    {
+        "code": "EP1031",
+        "name": "Physics Lab",
+        "section": "2",
+        "slot": "AN1",
+        "segment": "1-6",
+        "classroom": "PhyLab",
+        "instructors": "Dr. Arabinda Haldar",
+        "type": "lab",
+        "batches": [
+            "MEB24",
+            "MSMEB25"
+        ]
+    },
+    {
+        "code": "EP1031",
+        "name": "Physics Lab",
+        "section": "3",
+        "slot": "AN4",
+        "segment": "1-6",
+        "classroom": "PhyLab",
+        "instructors": "Dr. Arabinda Haldar",
+        "type": "lab",
+        "batches": [
+            "CHB24"
+        ]
+    },
+    {
+        "code": "EP1031",
+        "name": "Physics Lab",
+        "section": "4",
+        "slot": "AN5",
+        "segment": "1-6",
+        "classroom": "PhyLab",
+        "instructors": "Dr. Arabinda Haldar",
+        "type": "lab",
+        "batches": [
+            "BTB25",
+            "ESB24",
+            "MnCB25"
+        ]
+    },
+    {
+        "code": "CS3320",
+        "name": "Compilers-I",
+        "section": null,
+        "slot": "A",
+        "segment": "5-6",
+        "classroom": "LHC-4",
+        "instructors": "Dr. Ramakrishna Upadrasta",
+        "type": "theory",
+        "batches": [
+            "AIB24",
+            "CSB24",
+            "MnCB24"
+        ]
+    },
+    {
+        "code": "CS2030",
+        "name": "Theory of Computation",
+        "section": null,
+        "slot": "C",
+        "segment": "1-6",
+        "classroom": "A-LH2",
+        "instructors": "Dr. Nitin Saurabh",
+        "type": "theory",
+        "batches": [
+            "CSB24",
+            "MnCB24"
+        ]
+    },
+    {
+        "code": "ME2120",
+        "name": "Thermodynamics",
+        "section": null,
+        "slot": "A",
+        "segment": "1-6",
+        "classroom": "LHC-14",
+        "instructors": "Dr. Saravanan Balusamy",
+        "type": "theory",
+        "batches": [
+            "CEB25",
+            "MEB25"
+        ]
+    },
+    {
+        "code": "AI1110/EE1080",
+        "name": "Probability",
+        "section": "1",
+        "slot": "D",
+        "segment": "1-6",
+        "classroom": "LHC-12",
+        "instructors": "Dr. Myna Vajha, Dr Anjana Mahesh",
+        "type": "theory",
+        "batches": [
+            "EE_IDTB25",
+            "EEB25",
+            "BTB25"
+        ]
+    },
+    {
+        "code": "AI1110/EE1080",
+        "name": "Probability",
+        "section": "2",
+        "slot": "D",
+        "segment": "1-6",
+        "classroom": "LHC-14",
+        "instructors": "Dr. Myna Vajha, Dr Anjana Mahesh",
+        "type": "theory",
+        "batches": [
+            "AIB25",
+            "CSB25"
+        ]
+    },
+    {
+        "code": "MA4240",
+        "name": "Applied Statistics",
+        "section": null,
+        "slot": "R",
+        "segment": "1-6",
+        "classroom": "LHC-1",
+        "instructors": "Dr. Arunabha Majumdar",
+        "type": "theory",
+        "batches": [
+            "MnCB24"
+        ]
+    },
+    {
+        "code": "CS3523",
+        "name": "Operating Systems-II",
+        "section": null,
+        "slot": "E",
+        "segment": "1-6",
+        "classroom": "LHC-8",
+        "instructors": "Prof Sathya Peri",
+        "type": "theory",
+        "batches": [
+            "COB24",
+            "CSB24"
+        ]
+    },
+    {
+        "code": "CS3523",
+        "name": "Operating Systems-II lab",
+        "section": null,
+        "slot": "X (Wed 4 - 7 pm)",
+        "segment": "1-6",
+        "classroom": "LHC-8",
+        "instructors": "Prof Sathya Peri",
+        "type": "lab",
+        "batches": [
+            "COB24",
+            "CSB24"
+        ]
+    },
+    {
+        "code": "CS3563",
+        "name": "Database Management Systems 2",
+        "section": null,
+        "slot": "F",
+        "segment": "1-6",
+        "classroom": "LHC-8",
+        "instructors": "Dr. Manish Singh",
+        "type": "theory",
+        "batches": [
+            "AIB24",
+            "CSB24"
+        ]
+    },
+    {
+        "code": "BM1030",
+        "name": "Bioengineering",
+        "section": null,
+        "slot": "F",
+        "segment": "1-4",
+        "classroom": "LHC-12",
+        "instructors": "Dr. Renu John",
+        "type": "theory",
+        "batches": [
+            "AIB25",
+            "BMB25",
+            "COB25",
+            "ESB24"
+        ]
+    },
+    {
+        "code": "CH1140",
+        "name": "Thermodynamic Laws & Phase Transitions",
+        "section": null,
+        "slot": "C",
+        "segment": "1-6",
+        "classroom": "LHC-12",
+        "instructors": "Prof Saptarshi Majumdar",
+        "type": "theory",
+        "batches": [
+            "BTB25",
+            "CHB25",
+            "COB25",
+            "ESB25"
+        ]
+    },
+    {
+        "code": "ME3110",
+        "name": "Heat and Mass Transfer",
+        "section": null,
+        "slot": "R",
+        "segment": "1-6",
+        "classroom": "LHC-7",
+        "instructors": "Dr. Ankush",
+        "type": "theory",
+        "batches": [
+            "COB24",
+            "ICB24",
+            "MEB24"
+        ]
+    },
+    {
+        "code": "MS1230",
+        "name": "Physics of Solids",
+        "section": null,
+        "slot": "D",
+        "segment": "1-6",
+        "classroom": "MS-LH3",
+        "instructors": "Prof. Ranajith Ramadurai",
+        "type": "theory",
+        "batches": [
+            "MSMEB25",
+            "ESB25"
+        ]
+    },
+    {
+        "code": "ME3413",
+        "name": "Machine Drawing & Solid Modelling",
+        "section": null,
+        "slot": "A",
+        "segment": "1-3",
+        "classroom": "LHC-7",
+        "instructors": "Dr. Himabindu",
+        "type": "theory",
+        "batches": [
+            "COB23",
+            "MEB23"
+        ]
+    },
+    {
+        "code": "MA1230",
+        "name": "Series of Functions",
+        "section": null,
+        "slot": "A",
+        "segment": "1-2",
+        "classroom": "LHC-4",
+        "instructors": "Prof. Balasubramaniam Jayaram",
+        "type": "theory",
+        "batches": [
+            "AIB25",
+            "MnCB25",
+            "EEB24"
+        ]
+    },
+    {
+        "code": "EP1208",
+        "name": "Electricity & Magnetism",
+        "section": null,
+        "slot": "C",
+        "segment": "3-6",
+        "classroom": "LHC-2",
+        "instructors": "Dr. S Ghosh",
+        "type": "theory",
+        "batches": [
+            "BMB25",
+            "EPB25"
+        ]
+    },
+    {
+        "code": "BT2060/BT2063",
+        "name": "Molecular and Cellular Biology",
+        "section": null,
+        "slot": "Q",
+        "segment": "1-6",
+        "classroom": "LHC-9",
+        "instructors": "Dr. Gunjan Mehta",
+        "type": "theory",
+        "batches": [
+            "BTB24",
+            "COB24"
+        ]
+    },
+    {
+        "code": "EE3402",
+        "name": "Introduction to HDL",
+        "section": null,
+        "slot": "S",
+        "segment": "1-2",
+        "classroom": "LHC-9",
+        "instructors": "Prof Amit Acharyya",
+        "type": "theory",
+        "batches": [
+            "COB25"
+        ]
+    },
+    {
+        "code": "MS4023",
+        "name": "Electronic Structure & Atomistic Modeling of Materials",
+        "section": null,
+        "slot": "S",
+        "segment": "1-6",
+        "classroom": "LHC-8",
+        "instructors": "Anuj Goyal",
+        "type": "theory",
+        "batches": [
+            "COB24",
+            "MSMEB23"
+        ]
+    },
+    {
+        "code": "EE2101",
+        "name": "Control Systems",
+        "section": null,
+        "slot": "D",
+        "segment": "1-6",
+        "classroom": "LHC-4",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "EEB24",
+            "AIB24",
+            "AIB23"
+        ]
+    },
+    {
+        "code": "CH5150",
+        "name": "Optimization Techniques-I",
+        "section": null,
+        "slot": "B",
+        "segment": null,
+        "classroom": "A-117",
+        "instructors": "Prof. Kishalay",
+        "type": "theory",
+        "batches": [
+            "COB23"
+        ]
+    }
+]

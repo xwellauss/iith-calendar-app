@@ -1,0 +1,965 @@
+[
+    {
+        "code": "BT1010/BO1010",
+        "name": "Introduction to Life Sciences",
+        "section": "1",
+        "slot": "B",
+        "segment": "5-6",
+        "classroom": "LHC-5",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "CSB25",
+            "EEB25",
+            "EE_IDTB24",
+            "MnCB25",
+            "BTB25",
+            "BMB25",
+            "ICB22",
+            "ICB23",
+            "ICB24",
+            "ICB25"
+        ]
+    },
+    {
+        "code": "BT1010/BO1010",
+        "name": "Introduction to Life Sciences",
+        "section": "2",
+        "slot": "A",
+        "segment": "5-6",
+        "classroom": "LHC-13",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "CHB25",
+            "EPB25",
+            "MEB25",
+            "COB25",
+            "DESB25",
+            "ESB24",
+            "CEB25"
+        ]
+    },
+    {
+        "code": "BT1020",
+        "name": "Basic Bioinformatics",
+        "section": null,
+        "slot": "C",
+        "segment": "1-4",
+        "classroom": "LHC-3",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "BTB25",
+            "COB24",
+            "ESB25"
+        ]
+    },
+    {
+        "code": "BT1110",
+        "name": "Introduction to Bio-Nanotechnology",
+        "section": null,
+        "slot": "G",
+        "segment": "1-2",
+        "classroom": "LHC-1",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "BTB25",
+            "ESB25"
+        ]
+    },
+    {
+        "code": "BT2053",
+        "name": "Big Data Biology & Biological Databases",
+        "section": null,
+        "slot": "Q",
+        "segment": "1-6",
+        "classroom": "LHC-10",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "BTB24",
+            "COB23"
+        ]
+    },
+    {
+        "code": "CH5150",
+        "name": "Optimization Techniques - I",
+        "section": null,
+        "slot": "B",
+        "segment": "1-4",
+        "classroom": "LHC-1",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "COB23"
+        ]
+    },
+    {
+        "code": "CS1010",
+        "name": "Discrete Maths for Computer Science",
+        "section": null,
+        "slot": "C",
+        "segment": "1-6",
+        "classroom": "LHC-4",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "AIB25",
+            "CSB25",
+            "ESB24"
+        ]
+    },
+    {
+        "code": "CS3510",
+        "name": "Operating Systems I",
+        "section": null,
+        "slot": "Q",
+        "segment": "5-6",
+        "classroom": "LHC-4",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "COB24",
+            "CSB24",
+            "MnCB23",
+            "ESB24"
+        ]
+    },
+    {
+        "code": "CS3550",
+        "name": "Database Management Systems 1",
+        "section": null,
+        "slot": "R",
+        "segment": "3-4",
+        "classroom": "LHC-4",
+        "instructors": "Manish Singh",
+        "type": "theory",
+        "batches": [
+            "AIB24",
+            "CSB24",
+            "MnCB23"
+        ]
+    },
+    {
+        "code": "CS5300",
+        "name": "Parallel and Concurrent Programming",
+        "section": null,
+        "slot": "F",
+        "segment": "1-6",
+        "classroom": "LHC-1",
+        "instructors": "Sathya Peri",
+        "type": "theory",
+        "batches": [
+            "COB23"
+        ]
+    },
+    {
+        "code": "CY1010/CY1018/CY1017",
+        "name": "Environmental Chemistry",
+        "section": "1",
+        "slot": "P",
+        "segment": "1-4",
+        "classroom": "LHC-4",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "CSB25",
+            "MnCB25",
+            "E_IDTB25",
+            "BTB25",
+            "BMB25",
+            "ESB25"
+        ]
+    },
+    {
+        "code": "CY1010/CY1018/CY1017",
+        "name": "Environmental Chemistry",
+        "section": "2",
+        "slot": "Q",
+        "segment": "1-4",
+        "classroom": "LHC-5",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "CEB25",
+            "CHB25",
+            "COB25",
+            "EPB25",
+            "ICB25",
+            "MEB25",
+            "AIB24",
+            "AIB25"
+        ]
+    },
+    {
+        "code": "CY1031",
+        "name": "Chemistry Laboratory",
+        "section": null,
+        "slot": "AN2",
+        "segment": "1-6",
+        "classroom": "Chemistry Lab",
+        "instructors": "nan",
+        "type": "lab",
+        "batches": [
+            "EPB24"
+        ]
+    },
+    {
+        "code": "EE1202",
+        "name": "Digital Circuits",
+        "section": null,
+        "slot": "C",
+        "segment": "1-6",
+        "classroom": "LHC-12",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "COB25",
+            "EPB24",
+            "MnCB24",
+            "CSB24"
+        ]
+    },
+    {
+        "code": "EE2101",
+        "name": "Control Systems",
+        "section": null,
+        "slot": "C",
+        "segment": "1-6",
+        "classroom": "LHC-14",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "AIB23",
+            "EEB24",
+            "EE_IDTB24"
+        ]
+    },
+    {
+        "code": "EE3900/EE1206",
+        "name": "Linear Systems and Signal Processing",
+        "section": null,
+        "slot": "E",
+        "segment": "1-6",
+        "classroom": "LHC-4",
+        "instructors": "Lakshmi Prasad Natarajan",
+        "type": "theory",
+        "batches": [
+            "AIB24",
+            "BMB23",
+            "EPB23",
+            "MnCB23",
+            "MnCB24"
+        ]
+    },
+    {
+        "code": "EP1108",
+        "name": "Modern Physics",
+        "section": "1",
+        "slot": "A",
+        "segment": "3-6",
+        "classroom": "LHC-6",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "AIB25",
+            "CSB25",
+            "EEB25",
+            "MnCB25",
+            "BMB25",
+            "BTB25",
+            "EE_IDTB25",
+            "MSMEB25"
+        ]
+    },
+    {
+        "code": "EP1108",
+        "name": "Modern Physics",
+        "section": "2",
+        "slot": "B",
+        "segment": "3-6",
+        "classroom": "LHC-13",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "CEB25",
+            "CHB25",
+            "COB25",
+            "EPB25",
+            "ESB25",
+            "MEB25"
+        ]
+    },
+    {
+        "code": "EP1118",
+        "name": "Maths for Physics",
+        "section": null,
+        "slot": "D",
+        "segment": "1-4",
+        "classroom": "LHC-4",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "BMB25",
+            "EPB25",
+            "ICB25",
+            "MSMEB25",
+            "ESB25"
+        ]
+    },
+    {
+        "code": "ID1041",
+        "name": "Engineering Drawing",
+        "section": null,
+        "slot": "Wed 3:30-6:30 pm",
+        "segment": "1-6",
+        "classroom": "LHC-6",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "CEB25",
+            "MEB25",
+            "ESB24",
+            "ICB25",
+            "COB25"
+        ]
+    },
+    {
+        "code": "ID1054/ID1055",
+        "name": "Digital Fabrication",
+        "section": null,
+        "slot": "AN2",
+        "segment": "1-6",
+        "classroom": "LHC-1",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "EE_IDTB24"
+        ]
+    },
+    {
+        "code": "ID1063",
+        "name": "Introduction to Programming Theory",
+        "section": null,
+        "slot": "AN2",
+        "segment": "1-6",
+        "classroom": "LHC-5",
+        "instructors": "Srijith",
+        "type": "theory",
+        "batches": [
+            "AIB25",
+            "CSB25",
+            "EEB25",
+            "MnCB25",
+            "BMB25",
+            "BTB25",
+            "EE_IDTB25",
+            "CEB25",
+            "CHB25",
+            "COB25",
+            "EPB25",
+            "ESB25",
+            "ICB25",
+            "MEB25"
+        ]
+    },
+    {
+        "code": "ID1063",
+        "name": "Introduction to Programming Lab",
+        "section": null,
+        "slot": "Thu 6-9pm",
+        "segment": "1-6",
+        "classroom": "LHC-5",
+        "instructors": "Saurabh Kumar",
+        "type": "lab",
+        "batches": [
+            "AIB25",
+            "CSB25",
+            "EEB25",
+            "MnCB25",
+            "BMB25",
+            "BTB25",
+            "EE_IDTB25",
+            "CEB25",
+            "CHB25",
+            "COB25",
+            "EPB25",
+            "ESB25",
+            "ICB25",
+            "MEB25"
+        ]
+    },
+    {
+        "code": "ID1171",
+        "name": "Fabrication Lab - I",
+        "section": "1",
+        "slot": "M5",
+        "segment": "1-6",
+        "classroom": "FabLab",
+        "instructors": "nan",
+        "type": "lab",
+        "batches": [
+            "CEB25"
+        ]
+    },
+    {
+        "code": "ID1171",
+        "name": "Fabrication Lab - I",
+        "section": "2",
+        "slot": "AN2",
+        "segment": "1-6",
+        "classroom": "FabLab",
+        "instructors": "nan",
+        "type": "lab",
+        "batches": [
+            "ICB24",
+            "EE_IDTB24"
+        ]
+    },
+    {
+        "code": "ID1171",
+        "name": "Fabrication Lab - I",
+        "section": "3",
+        "slot": "AN5",
+        "segment": "1-6",
+        "classroom": "FabLab",
+        "instructors": "nan",
+        "type": "lab",
+        "batches": [
+            "MEB25"
+        ]
+    },
+    {
+        "code": "ID1171",
+        "name": "Fabrication Lab - I",
+        "section": "4",
+        "slot": "AN1",
+        "segment": "1-6",
+        "classroom": "FabLab",
+        "instructors": "nan",
+        "type": "lab",
+        "batches": [
+            "DESB25"
+        ]
+    },
+    {
+        "code": "ID2230",
+        "name": "Data Structures & Applications",
+        "section": null,
+        "slot": "P",
+        "segment": "1-6",
+        "classroom": "LHC-6",
+        "instructors": "MVP and Rakesh Venkat",
+        "type": "theory",
+        "batches": [
+            "AIB24",
+            "EEB23",
+            "MnCB24",
+            "BMB24",
+            "COB24",
+            "EPB24",
+            "ESB24"
+        ]
+    },
+    {
+        "code": "LA1760",
+        "name": "Communication Skills",
+        "section": "1",
+        "slot": "G",
+        "segment": "3-6",
+        "classroom": "LHC-4",
+        "instructors": "Shuhita Bhattacharjee, Nandini Ramesh Sankar, Srirupa Chatterjee, Anandita Pan",
+        "type": "theory",
+        "batches": [
+            "BMB25",
+            "BTB25",
+            "EE_IDTB25",
+            "MSMEB25",
+            "MnCB24",
+            "ICB24",
+            "CSB25"
+        ]
+    },
+    {
+        "code": "LA1760",
+        "name": "Communication Skills",
+        "section": "2",
+        "slot": "G",
+        "segment": "3-6",
+        "classroom": "LHC-6",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "CEB25",
+            "COB24",
+            "EPB25",
+            "ESB25",
+            "ICB25",
+            "DESB25",
+            "AIB25"
+        ]
+    },
+    {
+        "code": "LA1760",
+        "name": "Communication Skills",
+        "section": "3",
+        "slot": "G",
+        "segment": "3-6",
+        "classroom": "LHC-13",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "MEB25",
+            "CHB25",
+            "MnCB25",
+            "EEB25"
+        ]
+    },
+    {
+        "code": "MA1110",
+        "name": "Calculus-I",
+        "section": "1",
+        "slot": "B",
+        "segment": "1-2",
+        "classroom": "LHC-6",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "AIB25",
+            "CSB25",
+            "MnCB25",
+            "EE_IDTB25",
+            "BMB25",
+            "BTB25",
+            "MSMEB25",
+            "ESB25"
+        ]
+    },
+    {
+        "code": "MA1110",
+        "name": "Calculus-I",
+        "section": "2",
+        "slot": "A",
+        "segment": "1-2",
+        "classroom": "LHC-13",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "CEB25",
+            "CHB25",
+            "COB25",
+            "EPB25",
+            "ICB25",
+            "MEB25"
+        ]
+    },
+    {
+        "code": "MA1220",
+        "name": "Calculus-II",
+        "section": "1",
+        "slot": "B",
+        "segment": "3-4",
+        "classroom": "LHC-6",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "AIB25",
+            "CSB25",
+            "MnCB25",
+            "EE_IDTB25",
+            "BMB25",
+            "BTB25",
+            "MSMEB25",
+            "ESB25"
+        ]
+    },
+    {
+        "code": "MA1220",
+        "name": "Calculus-II",
+        "section": "2",
+        "slot": "A",
+        "segment": "3-4",
+        "classroom": "LHC-13",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "CEB25",
+            "CHB25",
+            "COB25",
+            "EPB25",
+            "ICB25",
+            "MEB25"
+        ]
+    },
+    {
+        "code": "MA2110",
+        "name": "Probability",
+        "section": null,
+        "slot": "D",
+        "segment": "1-2",
+        "classroom": "LHC-6",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "BMB24",
+            "CEB24",
+            "COB24",
+            "EE_IDTB24",
+            "EPB24",
+            "ICB24",
+            "MEB24",
+            "ESB24"
+        ]
+    },
+    {
+        "code": "MA2120",
+        "name": "Transform Techniques",
+        "section": null,
+        "slot": "D",
+        "segment": "3-4",
+        "classroom": "LHC-6",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "BMB24",
+            "CEB24",
+            "COB24",
+            "CSB24",
+            "MEB24",
+            "MnCB24",
+            "ESB24"
+        ]
+    },
+    {
+        "code": "MA2150",
+        "name": "Introduction to Metric Spaces",
+        "section": null,
+        "slot": "D",
+        "segment": "5-6",
+        "classroom": "LHC-1",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "AIB24",
+            "MnCB24"
+        ]
+    },
+    {
+        "code": "MA2550",
+        "name": "Linear Algebra",
+        "section": null,
+        "slot": "F",
+        "segment": "1-6",
+        "classroom": "LHC-3",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "CSB24",
+            "MnCB24"
+        ]
+    },
+    {
+        "code": "MA3060/MA5060",
+        "name": "Numerical Analysis",
+        "section": null,
+        "slot": "A",
+        "segment": "1-6",
+        "classroom": "LHC-2",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "AIB23",
+            "MnCB23",
+            "AIB24"
+        ]
+    },
+    {
+        "code": "ME2110",
+        "name": "Mechanics of Solids",
+        "section": null,
+        "slot": "R",
+        "segment": "1-6",
+        "classroom": "LHC-12",
+        "instructors": "Prabhat",
+        "type": "theory",
+        "batches": [
+            "COB24",
+            "MEB24",
+            "ESB24",
+            "MSMEB25"
+        ]
+    },
+    {
+        "code": "ME2240",
+        "name": "Fluid Mechanics",
+        "section": null,
+        "slot": "E",
+        "segment": "1-6",
+        "classroom": "LHC-12",
+        "instructors": "Ranabir",
+        "type": "theory",
+        "batches": [
+            "COB24",
+            "ICB24",
+            "MEB24",
+            "ESB24"
+        ]
+    },
+    {
+        "code": "ME3030",
+        "name": "Modelling and Simulation",
+        "section": null,
+        "slot": "S",
+        "segment": "1-6",
+        "classroom": "LHC-3",
+        "instructors": "Ashok",
+        "type": "theory",
+        "batches": [
+            "COB23",
+            "MEB23"
+        ]
+    },
+    {
+        "code": "ME3180",
+        "name": "FEM and CFD Theory",
+        "section": null,
+        "slot": "R",
+        "segment": "1-6",
+        "classroom": "LHC-3",
+        "instructors": "Chandra Prakash & Sachidananda",
+        "type": "theory",
+        "batches": [
+            "COB22",
+            "COB23",
+            "MEB23"
+        ]
+    },
+    {
+        "code": "MS2220",
+        "name": "Fundamentals of Physical Metallurgy",
+        "section": null,
+        "slot": "S",
+        "segment": "1-6",
+        "classroom": "LHC-9",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "MEB24"
+        ]
+    },
+    {
+        "code": "CH2120",
+        "name": "Numerical Methods",
+        "section": null,
+        "slot": "F",
+        "segment": "1-6",
+        "classroom": "A-119",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "CHB24",
+            "ESB24",
+            "BMB24"
+        ]
+    },
+    {
+        "code": "CS1000",
+        "name": "Introduction to computing",
+        "section": null,
+        "slot": "E",
+        "segment": "3-6",
+        "classroom": "LHC-3",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "ESB25",
+            "CSB25"
+        ]
+    },
+    {
+        "code": "MS1990",
+        "name": "Introduction to Material science and Engineering",
+        "section": null,
+        "slot": "Q",
+        "segment": "1-2",
+        "classroom": "LHC-3",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "ESB25",
+            "MSMEB25"
+        ]
+    },
+    {
+        "code": "MS2860",
+        "name": "Computational Methods in Material Science",
+        "section": null,
+        "slot": "S",
+        "segment": "3-6",
+        "classroom": "LHC-2",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "COB24",
+            "MSMEB24"
+        ]
+    },
+    {
+        "code": "CS6013",
+        "name": "Advanced Data Structures and Algorithms",
+        "section": null,
+        "slot": "G",
+        "segment": "1-6",
+        "classroom": "LHC-3",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "CSEM25",
+            "AIM25"
+        ]
+    },
+    {
+        "code": "EE5817",
+        "name": "Probability and Random Processes",
+        "section": null,
+        "slot": "Q",
+        "segment": "1-6",
+        "classroom": "LHC-2",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "AIM25",
+            "EECSPLM25"
+        ]
+    },
+    {
+        "code": "EE5609",
+        "name": "Matrix Theory",
+        "section": null,
+        "slot": "F",
+        "segment": "1-6",
+        "classroom": "LHC-2",
+        "instructors": "Mohammed Zafar",
+        "type": "theory",
+        "batches": [
+            "AIM25",
+            "EECSPLM25"
+        ]
+    },
+    {
+        "code": "EE5610/AI5000/AI2000",
+        "name": "Pattern Recognition and Maching Learning",
+        "section": null,
+        "slot": "C",
+        "segment": "1-6",
+        "classroom": "LHC-6",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "AIM25",
+            "SMM25",
+            "AIB24"
+        ]
+    },
+    {
+        "code": "CC1010",
+        "name": "Introduction to Climate Change",
+        "section": null,
+        "slot": "C",
+        "segment": "5-6",
+        "classroom": "LHC-2",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "MSMEB25",
+            "MSMEB22"
+        ]
+    },
+    {
+        "code": "MS2970",
+        "name": "Materials thermodynamics and kinetics",
+        "section": null,
+        "slot": "P",
+        "segment": "1-6",
+        "classroom": "LHC-1",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "COB23",
+            "MSMEB24"
+        ]
+    },
+    {
+        "code": "MS1980",
+        "name": "Fundamental of scientific computing",
+        "section": null,
+        "slot": "E",
+        "segment": "1-4",
+        "classroom": "LHC-1",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "COB25",
+            "MSMEB25"
+        ]
+    },
+    {
+        "code": "EE1030/AI1000",
+        "name": "Matrix Theory",
+        "section": null,
+        "slot": "F",
+        "segment": "1-6",
+        "classroom": "LHC-4",
+        "instructors": "GVV Sharma",
+        "type": "theory",
+        "batches": [
+            "EEB25",
+            "AIB25",
+            "EE_IDTB24"
+        ]
+    },
+    {
+        "code": "EE1010",
+        "name": "Mathematics for Electrical Engineers",
+        "section": null,
+        "slot": "E",
+        "segment": "1-6",
+        "classroom": "LHC-8",
+        "instructors": "Aditya Siripuram",
+        "type": "theory",
+        "batches": [
+            "EEB25",
+            "EE_IDTB25"
+        ]
+    },
+    {
+        "code": "EE1101",
+        "name": "Circuits and Network Analysis",
+        "section": null,
+        "slot": "D",
+        "segment": "1-6",
+        "classroom": "LHC-8",
+        "instructors": "Seshadri Sravan Kumar",
+        "type": "theory",
+        "batches": [
+            "EEB25",
+            "EE_IDTB25"
+        ]
+    },
+    {
+        "code": "AI2100/AI5100",
+        "name": "Deep Learning",
+        "section": null,
+        "slot": "D",
+        "segment": "1-6",
+        "classroom": "LHC-13",
+        "instructors": "nan",
+        "type": "theory",
+        "batches": [
+            "AIB23",
+            "AIM25"
+        ]
+    }
+]

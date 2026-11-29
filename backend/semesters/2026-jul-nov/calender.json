@@ -47,12 +47,17 @@
             "id": 3,
             "name": "Gandhi Jayanthi",
             "date": "2026-10-02"
+        },
+        {
+            "id": 4,
+            "name": "Dussehra",
+            "date": "2026-10-20"
         }
     ],
     "breaks": [
         {
             "id": 1,
-            "start_date": "2026-10-18",
+            "start_date": "2026-10-19",
             "end_date": "2026-10-23"
         }
     ]
