@@ -1,5 +1,6 @@
 [
     {
+        "course_id": "LA5180-s1",
         "code": "LA5180",
         "name": "Communication Skills: Advanced",
         "section": "1",
@@ -13,6 +14,7 @@
         ]
     },
     {
+        "course_id": "LA5180-s2",
         "code": "LA5180",
         "name": "Communication Skills: Advanced",
         "section": "2",
@@ -26,6 +28,7 @@
         ]
     },
     {
+        "course_id": "LA5180-s3",
         "code": "LA5180",
         "name": "Communication Skills: Advanced",
         "section": "3",
@@ -39,6 +42,7 @@
         ]
     },
     {
+        "course_id": "LA5180-s4",
         "code": "LA5180",
         "name": "Communication Skills: Advanced",
         "section": "4",
@@ -52,6 +56,7 @@
         ]
     },
     {
+        "course_id": "ID1054-s1",
         "code": "ID1054",
         "name": "Digital Fabrication",
         "section": "1",
@@ -70,6 +75,7 @@
         ]
     },
     {
+        "course_id": "ID1054-s2",
         "code": "ID1054",
         "name": "Digital Fabrication",
         "section": "2",
@@ -88,6 +94,7 @@
         ]
     },
     {
+        "course_id": "MA1150-s1",
         "code": "MA1150",
         "name": "Differential Equations",
         "section": "1",
@@ -105,6 +112,7 @@
         ]
     },
     {
+        "course_id": "MA1150-s2",
         "code": "MA1150",
         "name": "Differential Equations",
         "section": "2",
@@ -120,6 +128,7 @@
         ]
     },
     {
+        "course_id": "MA1150-s3",
         "code": "MA1150",
         "name": "Differential Equations",
         "section": "3",
@@ -136,6 +145,7 @@
         ]
     },
     {
+        "course_id": "ID4006",
         "code": "ID4006",
         "name": "Ethics and Values",
         "section": null,
@@ -164,6 +174,7 @@
         ]
     },
     {
+        "course_id": "MA1140-s1",
         "code": "MA1140",
         "name": "Elementary Linear Algebra",
         "section": "1",
@@ -181,6 +192,7 @@
         ]
     },
     {
+        "course_id": "MA1140-s2",
         "code": "MA1140",
         "name": "Elementary Linear Algebra",
         "section": "2",
@@ -199,6 +211,7 @@
         ]
     },
     {
+        "course_id": "ID1050-AI1100",
         "code": "ID1050/AI1100",
         "name": "Artificial Intelligence",
         "section": null,
@@ -222,6 +235,7 @@
         ]
     },
     {
+        "course_id": "MA2140-s1",
         "code": "MA2140",
         "name": "Introduction to Statistics",
         "section": "1",
@@ -239,6 +253,7 @@
         ]
     },
     {
+        "course_id": "MA2140-s2",
         "code": "MA2140",
         "name": "Introduction to Statistics",
         "section": "2",
@@ -254,6 +269,7 @@
         ]
     },
     {
+        "course_id": "CY1031-lab-s1",
         "code": "CY1031",
         "name": "Chemistry Laboratory",
         "section": "1",
@@ -268,6 +284,7 @@
         ]
     },
     {
+        "course_id": "CY1031-lab-s2",
         "code": "CY1031",
         "name": "Chemistry Laboratory",
         "section": "2",
@@ -282,6 +299,7 @@
         ]
     },
     {
+        "course_id": "CY1031-lab-s3",
         "code": "CY1031",
         "name": "Chemistry Laboratory",
         "section": "3",
@@ -295,6 +313,7 @@
         ]
     },
     {
+        "course_id": "CY1031-lab-s4",
         "code": "CY1031",
         "name": "Chemistry Laboratory",
         "section": "4",
@@ -308,6 +327,7 @@
         ]
     },
     {
+        "course_id": "MA2130-s1",
         "code": "MA2130",
         "name": "Complex Variables",
         "section": "1",
@@ -323,6 +343,7 @@
         ]
     },
     {
+        "course_id": "MA2130-s2",
         "code": "MA2130",
         "name": "Complex Variables",
         "section": "2",
@@ -339,6 +360,7 @@
         ]
     },
     {
+        "course_id": "ME1020-s1",
         "code": "ME1020",
         "name": "Engineering Mechanics",
         "section": "1",
@@ -354,6 +376,7 @@
         ]
     },
     {
+        "course_id": "ME1020-s2",
         "code": "ME1020",
         "name": "Engineering Mechanics",
         "section": "2",
@@ -368,6 +391,7 @@
         ]
     },
     {
+        "course_id": "EE1102-EE1100",
         "code": "EE1102/EE1100",
         "name": "Basic of Electrical Engineering",
         "section": null,
@@ -386,6 +410,7 @@
         ]
     },
     {
+        "course_id": "CS2443",
         "code": "CS2443",
         "name": "Algorithms",
         "section": null,
@@ -402,6 +427,7 @@
         ]
     },
     {
+        "course_id": "EP1031-lab-s1",
         "code": "EP1031",
         "name": "Physics Lab",
         "section": "1",
@@ -416,6 +442,7 @@
         ]
     },
     {
+        "course_id": "EP1031-lab-s2",
         "code": "EP1031",
         "name": "Physics Lab",
         "section": "2",
@@ -430,6 +457,7 @@
         ]
     },
     {
+        "course_id": "EP1031-lab-s3",
         "code": "EP1031",
         "name": "Physics Lab",
         "section": "3",
@@ -443,6 +471,7 @@
         ]
     },
     {
+        "course_id": "EP1031-lab-s4",
         "code": "EP1031",
         "name": "Physics Lab",
         "section": "4",
@@ -458,6 +487,7 @@
         ]
     },
     {
+        "course_id": "CS3320",
         "code": "CS3320",
         "name": "Compilers-I",
         "section": null,
@@ -473,6 +503,7 @@
         ]
     },
     {
+        "course_id": "CS2030",
         "code": "CS2030",
         "name": "Theory of Computation",
         "section": null,
@@ -487,6 +518,7 @@
         ]
     },
     {
+        "course_id": "ME2120",
         "code": "ME2120",
         "name": "Thermodynamics",
         "section": null,
@@ -501,6 +533,7 @@
         ]
     },
     {
+        "course_id": "AI1110-EE1080-s1",
         "code": "AI1110/EE1080",
         "name": "Probability",
         "section": "1",
@@ -516,6 +549,7 @@
         ]
     },
     {
+        "course_id": "AI1110-EE1080-s2",
         "code": "AI1110/EE1080",
         "name": "Probability",
         "section": "2",
@@ -530,6 +564,7 @@
         ]
     },
     {
+        "course_id": "MA4240",
         "code": "MA4240",
         "name": "Applied Statistics",
         "section": null,
@@ -543,6 +578,7 @@
         ]
     },
     {
+        "course_id": "CS3523",
         "code": "CS3523",
         "name": "Operating Systems-II",
         "section": null,
@@ -557,6 +593,7 @@
         ]
     },
     {
+        "course_id": "CS3523-lab",
         "code": "CS3523",
         "name": "Operating Systems-II lab",
         "section": null,
@@ -571,6 +608,7 @@
         ]
     },
     {
+        "course_id": "CS3563",
         "code": "CS3563",
         "name": "Database Management Systems 2",
         "section": null,
@@ -585,6 +623,7 @@
         ]
     },
     {
+        "course_id": "BM1030",
         "code": "BM1030",
         "name": "Bioengineering",
         "section": null,
@@ -601,6 +640,7 @@
         ]
     },
     {
+        "course_id": "CH1140",
         "code": "CH1140",
         "name": "Thermodynamic Laws & Phase Transitions",
         "section": null,
@@ -617,6 +657,7 @@
         ]
     },
     {
+        "course_id": "ME3110",
         "code": "ME3110",
         "name": "Heat and Mass Transfer",
         "section": null,
@@ -632,6 +673,7 @@
         ]
     },
     {
+        "course_id": "MS1230",
         "code": "MS1230",
         "name": "Physics of Solids",
         "section": null,
@@ -646,6 +688,7 @@
         ]
     },
     {
+        "course_id": "ME3413",
         "code": "ME3413",
         "name": "Machine Drawing & Solid Modelling",
         "section": null,
@@ -660,6 +703,7 @@
         ]
     },
     {
+        "course_id": "MA1230",
         "code": "MA1230",
         "name": "Series of Functions",
         "section": null,
@@ -675,6 +719,7 @@
         ]
     },
     {
+        "course_id": "EP1208",
         "code": "EP1208",
         "name": "Electricity & Magnetism",
         "section": null,
@@ -689,6 +734,7 @@
         ]
     },
     {
+        "course_id": "BT2060-BT2063",
         "code": "BT2060/BT2063",
         "name": "Molecular and Cellular Biology",
         "section": null,
@@ -703,6 +749,7 @@
         ]
     },
     {
+        "course_id": "EE3402",
         "code": "EE3402",
         "name": "Introduction to HDL",
         "section": null,
@@ -716,6 +763,7 @@
         ]
     },
     {
+        "course_id": "MS4023",
         "code": "MS4023",
         "name": "Electronic Structure & Atomistic Modeling of Materials",
         "section": null,
@@ -730,6 +778,7 @@
         ]
     },
     {
+        "course_id": "EE2101",
         "code": "EE2101",
         "name": "Control Systems",
         "section": null,
@@ -745,6 +794,7 @@
         ]
     },
     {
+        "course_id": "CH5150",
         "code": "CH5150",
         "name": "Optimization Techniques-I",
         "section": null,

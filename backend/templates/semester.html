@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title>{{ semester_id }}</title></head>
+<body>
+  <h1>Semester: {{ semester_id }}</h1>
+  <ul>
+    {% for link in sub_links %}
+      <li><a href="{{ link.href }}">{{ link.label }}</a></li>
+    {% endfor %}
+  </ul>
+  <p><a href="/semesters">Back to all semesters</a></p>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>Home</title></head>
+<body>
+  <h1>IITH Calendar App</h1>
+  <ul>
+    {% for link in links %}
+      <li><a href="{{ link.href }}">{{ link.label }}</a></li>
+    {% endfor %}
+  </ul>
+</body>
+</html>

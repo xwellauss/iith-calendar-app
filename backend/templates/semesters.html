@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title>Semesters</title></head>
+<body>
+  <h1>Semesters</h1>
+  <ul>
+    {% for sem_id in semester_ids %}
+      <li><a href="/semesters/{{ sem_id }}">{{ sem_id }}</a></li>
+    {% endfor %}
+  </ul>
+  <p><a href="/">Back to Home</a></p>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Semester Calendar</title>
+
+    <style>
+        body {
+            font-family: sans-serif;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+
+        .card {
+            background: white;
+            padding: 16px;
+            margin: 12px 0;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+        }
+
+        h2 {
+            margin-top: 30px;
+        }
+
+        .holiday {
+            border-left: 5px solid #ef4444;
+        }
+
+        .segment {
+            border-left: 5px solid #3b82f6;
+        }
+
+        .break {
+            border-left: 5px solid #8b5cf6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>{{ calendar.semester_id }}</h1>
+
+    <h2>Teaching Segments</h2>
+
+    {% for segment in calendar.segments %}
+        <div class="card segment">
+            <h3>Segment {{ segment.id }}</h3>
+            <p>{{ segment.start_date }} — {{ segment.end_date }}</p>
+        </div>
+    {% endfor %}
+
+
+    <h2>Holidays</h2>
+
+    {% for holiday in calendar.holidays %}
+        <div class="card holiday">
+            <h3>{{ holiday.name }}</h3>
+            <p>{{ holiday.date }}</p>
+        </div>
+    {% endfor %}
+
+
+    <h2>Breaks</h2>
+
+    {% for break in calendar.breaks %}
+        <div class="card break">
+            <h3>Semester Break {{ break.id }}</h3>
+            <p>{{ break.start_date }} — {{ break.end_date }}</p>
+        </div>
+    {% endfor %}
+
+</body>
+</html>
+

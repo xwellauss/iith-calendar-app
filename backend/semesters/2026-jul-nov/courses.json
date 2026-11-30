@@ -1,5 +1,6 @@
 [
     {
+        "course_id": "BT1010-s1",
         "code": "BT1010",
         "name": "Introduction to Life Sciences",
         "section": "1",
@@ -19,6 +20,7 @@
         ]
     },
     {
+        "course_id": "BT1010-s2",
         "code": "BT1010",
         "name": "Introduction to Life Sciences",
         "section": "2",
@@ -38,6 +40,7 @@
         ]
     },
     {
+        "course_id": "BT1020",
         "code": "BT1020",
         "name": "Basic Bioinformatics",
         "section": null,
@@ -53,6 +56,7 @@
         ]
     },
     {
+        "course_id": "BT1110",
         "code": "BT1110",
         "name": "Introduction to Bio-Nanotechnology",
         "section": null,
@@ -67,6 +71,7 @@
         ]
     },
     {
+        "course_id": "BT2053",
         "code": "BT2053",
         "name": "Big Data Biology & Biological Databases",
         "section": null,
@@ -81,6 +86,7 @@
         ]
     },
     {
+        "course_id": "CS1010",
         "code": "CS1010",
         "name": "Discrete Maths for Computer Science",
         "section": null,
@@ -96,6 +102,7 @@
         ]
     },
     {
+        "course_id": "CS2323",
         "code": "CS2323",
         "name": "Computer Architecture",
         "section": null,
@@ -109,6 +116,7 @@
         ]
     },
     {
+        "course_id": "CS3510",
         "code": "CS3510",
         "name": "Operating Systems I",
         "section": null,
@@ -125,6 +133,7 @@
         ]
     },
     {
+        "course_id": "CS3550",
         "code": "CS3550",
         "name": "Database Management Systems 1",
         "section": null,
@@ -140,6 +149,7 @@
         ]
     },
     {
+        "course_id": "CS5280",
         "code": "CS5280",
         "name": "Concurrency Control in Transactional Systems",
         "section": null,
@@ -153,6 +163,7 @@
         ]
     },
     {
+        "course_id": "CY1010-s1",
         "code": "CY1010",
         "name": "Environmental Chemistry",
         "section": "1",
@@ -171,6 +182,7 @@
         ]
     },
     {
+        "course_id": "CY1010-s2",
         "code": "CY1010",
         "name": "Environmental Chemistry",
         "section": "2",
@@ -190,6 +202,7 @@
         ]
     },
     {
+        "course_id": "CY1031-lab",
         "code": "CY1031",
         "name": "Chemistry Laboratory",
         "section": null,
@@ -203,6 +216,7 @@
         ]
     },
     {
+        "course_id": "EE1202",
         "code": "EE1202",
         "name": "Digital Circuits",
         "section": null,
@@ -219,6 +233,7 @@
         ]
     },
     {
+        "course_id": "EE3900-EE1206",
         "code": "EE3900/EE1206",
         "name": "Linear Systems and Signal Processing",
         "section": null,
@@ -236,6 +251,7 @@
         ]
     },
     {
+        "course_id": "EP1108-s1",
         "code": "EP1108",
         "name": "Modern Physics",
         "section": "1",
@@ -255,6 +271,7 @@
         ]
     },
     {
+        "course_id": "EP1108-s2",
         "code": "EP1108",
         "name": "Modern Physics",
         "section": "2",
@@ -274,6 +291,7 @@
         ]
     },
     {
+        "course_id": "EP1118",
         "code": "EP1118",
         "name": "Maths for Physics",
         "section": null,
@@ -292,6 +310,7 @@
         ]
     },
     {
+        "course_id": "ID1041",
         "code": "ID1041",
         "name": "Engineering Drawing",
         "section": null,
@@ -309,6 +328,7 @@
         ]
     },
     {
+        "course_id": "ID1063",
         "code": "ID1063",
         "name": "Introduction to Programming Theory",
         "section": null,
@@ -335,6 +355,7 @@
         ]
     },
     {
+        "course_id": "ID1063-lab",
         "code": "ID1063",
         "name": "Introduction to Programming Lab",
         "section": null,
@@ -361,6 +382,7 @@
         ]
     },
     {
+        "course_id": "ID1171-lab-s1",
         "code": "ID1171",
         "name": "Fabrication Lab - I",
         "section": "1",
@@ -374,6 +396,7 @@
         ]
     },
     {
+        "course_id": "ID1171-lab-s2",
         "code": "ID1171",
         "name": "Fabrication Lab - I",
         "section": "2",
@@ -387,6 +410,7 @@
         ]
     },
     {
+        "course_id": "ID1171-lab-s3",
         "code": "ID1171",
         "name": "Fabrication Lab - I",
         "section": "3",
@@ -401,6 +425,7 @@
         ]
     },
     {
+        "course_id": "ID1171-lab-s4",
         "code": "ID1171",
         "name": "Fabrication Lab - I",
         "section": "4",
@@ -415,6 +440,7 @@
         ]
     },
     {
+        "course_id": "ID2230",
         "code": "ID2230",
         "name": "Data Structures & Applications",
         "section": null,
@@ -436,6 +462,7 @@
         ]
     },
     {
+        "course_id": "LA1760-s1",
         "code": "LA1760",
         "name": "Communication Skills",
         "section": "1",
@@ -454,6 +481,7 @@
         ]
     },
     {
+        "course_id": "LA1760-s2",
         "code": "LA1760",
         "name": "Communication Skills",
         "section": "2",
@@ -471,6 +499,7 @@
         ]
     },
     {
+        "course_id": "LA1760-s3",
         "code": "LA1760",
         "name": "Communication Skills",
         "section": "3",
@@ -488,6 +517,7 @@
         ]
     },
     {
+        "course_id": "MA1110-s1",
         "code": "MA1110",
         "name": "Calculus-I",
         "section": "1",
@@ -507,6 +537,7 @@
         ]
     },
     {
+        "course_id": "MA1110-s2",
         "code": "MA1110",
         "name": "Calculus-I",
         "section": "2",
@@ -526,6 +557,7 @@
         ]
     },
     {
+        "course_id": "MA1220-s1",
         "code": "MA1220",
         "name": "Calculus-II",
         "section": "1",
@@ -544,6 +576,7 @@
         ]
     },
     {
+        "course_id": "MA1220-s2",
         "code": "MA1220",
         "name": "Calculus-II",
         "section": "2",
@@ -564,6 +597,7 @@
         ]
     },
     {
+        "course_id": "MA2110",
         "code": "MA2110",
         "name": "Probability",
         "section": null,
@@ -583,6 +617,7 @@
         ]
     },
     {
+        "course_id": "MA2120",
         "code": "MA2120",
         "name": "Transform Techniques",
         "section": null,
@@ -603,6 +638,7 @@
         ]
     },
     {
+        "course_id": "MA2150",
         "code": "MA2150",
         "name": "Introduction to Metric Spaces",
         "section": null,
@@ -618,6 +654,7 @@
         ]
     },
     {
+        "course_id": "MA2550",
         "code": "MA2550",
         "name": "Linear Algebra",
         "section": null,
@@ -632,6 +669,7 @@
         ]
     },
     {
+        "course_id": "MA3060",
         "code": "MA3060",
         "name": "Numerical Analysis",
         "section": null,
@@ -646,6 +684,7 @@
         ]
     },
     {
+        "course_id": "ME2110-s1",
         "code": "ME2110",
         "name": "Mechanics of Solids",
         "section": "1",
@@ -659,6 +698,7 @@
         ]
     },
     {
+        "course_id": "ME2110-s2",
         "code": "ME2110",
         "name": "Mechanics of Solids",
         "section": "2",
@@ -673,6 +713,7 @@
         ]
     },
     {
+        "course_id": "ME2240-s1",
         "code": "ME2240",
         "name": "Fluid Mechanics",
         "section": "1",
@@ -687,6 +728,7 @@
         ]
     },
     {
+        "course_id": "ME2240-s2",
         "code": "ME2240",
         "name": "Fluid Mechanics",
         "section": "2",
@@ -701,6 +743,7 @@
         ]
     },
     {
+        "course_id": "ME3030",
         "code": "ME3030",
         "name": "Modelling and Simulation",
         "section": null,
@@ -715,6 +758,7 @@
         ]
     },
     {
+        "course_id": "ME3180",
         "code": "ME3180",
         "name": "FEM and CFD Theory",
         "section": null,
@@ -729,6 +773,7 @@
         ]
     },
     {
+        "course_id": "CH2120",
         "code": "CH2120",
         "name": "Numerical Methods",
         "section": null,
@@ -743,6 +788,7 @@
         ]
     },
     {
+        "course_id": "CS1000",
         "code": "CS1000",
         "name": "Introduction to computing",
         "section": null,
@@ -757,6 +803,7 @@
         ]
     },
     {
+        "course_id": "MS1990",
         "code": "MS1990",
         "name": "Introduction to Material science and Engineering",
         "section": null,
@@ -772,6 +819,7 @@
         ]
     },
     {
+        "course_id": "MS2860",
         "code": "MS2860",
         "name": "Computational Methods in Material Science",
         "section": null,
@@ -786,6 +834,7 @@
         ]
     },
     {
+        "course_id": "CS6013",
         "code": "CS6013",
         "name": "Advanced Data Structures and Algorithms",
         "section": null,
@@ -801,6 +850,7 @@
         ]
     },
     {
+        "course_id": "EE5817-AI5030",
         "code": "EE5817/AI5030",
         "name": "Probability and Random Processes",
         "section": null,
@@ -815,6 +865,7 @@
         ]
     },
     {
+        "course_id": "EE5609",
         "code": "EE5609",
         "name": "Matrix Theory",
         "section": null,
@@ -829,6 +880,7 @@
         ]
     },
     {
+        "course_id": "EE5610-AI5000-AI2000",
         "code": "EE5610/AI5000/AI2000",
         "name": "Pattern Recognition and Machine Learning",
         "section": null,
@@ -846,6 +898,7 @@
         ]
     },
     {
+        "course_id": "CC1010",
         "code": "CC1010",
         "name": "Introduction to Climate Change",
         "section": null,
@@ -860,6 +913,7 @@
         ]
     },
     {
+        "course_id": "MS2970",
         "code": "MS2970",
         "name": "Materials thermodynamics and kinetics",
         "section": null,
@@ -874,6 +928,7 @@
         ]
     },
     {
+        "course_id": "MS1980",
         "code": "MS1980",
         "name": "Fundamental of scientific computing",
         "section": null,
@@ -888,6 +943,7 @@
         ]
     },
     {
+        "course_id": "EE1030",
         "code": "EE1030",
         "name": "Matrix Theory",
         "section": null,
@@ -902,6 +958,7 @@
         ]
     },
     {
+        "course_id": "AI1000",
         "code": "AI1000",
         "name": "Matrix Theory",
         "section": null,
@@ -915,6 +972,7 @@
         ]
     },
     {
+        "course_id": "EE1010-s1",
         "code": "EE1010",
         "name": "Mathematics for Electrical Engineers",
         "section": "1",
@@ -928,6 +986,7 @@
         ]
     },
     {
+        "course_id": "EE1010-s2",
         "code": "EE1010",
         "name": "Mathematics for Electrical Engineers",
         "section": "2",
@@ -941,6 +1000,7 @@
         ]
     },
     {
+        "course_id": "EE1101",
         "code": "EE1101",
         "name": "Circuits and Network Analysis",
         "section": null,
@@ -955,6 +1015,7 @@
         ]
     },
     {
+        "course_id": "AI2100-AI5100",
         "code": "AI2100/AI5100",
         "name": "Deep Learning",
         "section": null,
@@ -969,6 +1030,7 @@
         ]
     },
     {
+        "course_id": "ME3445-lab",
         "code": "ME3445",
         "name": "FEM Lab",
         "section": null,
@@ -983,6 +1045,7 @@
         ]
     },
     {
+        "course_id": "ME3455-lab",
         "code": "ME3455",
         "name": "CFD Lab",
         "section": null,
@@ -997,6 +1060,7 @@
         ]
     },
     {
+        "course_id": "MS1830",
         "code": "MS1830",
         "name": "Fundamentals of Physical Metallurgy",
         "section": null,

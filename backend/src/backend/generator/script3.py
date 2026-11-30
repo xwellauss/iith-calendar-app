@@ -22,8 +22,8 @@ MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", 
 DATE_RE = re.compile(r"(\d{1,2})\s*(" + "|".join(MONTHS) + ")", re.I)
 
 semester_id = input("Enter Semester ID (YYYY-SM-EM): ")
-year = int(input("Enter Year of the dates (YYYY): "))
-pdf_path = f"./docs/{semester_id}/academic_calendar.pdf"
+year = int(semester_id[:4])
+pdf_path = f"./docs/{semester_id}/calendar.pdf"
 page_no = 2
 
 output_dir = Path(f'semesters/{semester_id}')
@@ -151,14 +151,19 @@ for i in range(1, 7):
 
 print(segments)
 
-calender_data = {
+calendar_data = {
     "semester_id": semester_id,
     "segments": segments,
     "holidays": holidays,
     "breaks": breaks
 }
 
-cv2.imwrite(f"{output_dir}/debug.png", img)     # green = dates read, red = holiday names read
+#cv2.imwrite(f"{output_dir}/debug.png", img)     # green = dates read, red = holiday names read
 
-with open(f"{output_dir}/calender.json", "w", encoding="utf-8") as file:
-    json.dump(calender_data, file, indent=4)
+def generate_json():
+    with open(f"{output_dir}/calendar.json", "w", encoding="utf-8") as file:
+        json.dump(calendar_data, file, indent=4)
+
+
+if __name__ == "__main__":
+    generate_json()

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course List</title>
+</head>
+<body>
+    <h1>Available Courses</h1>
+
+    {% for course in courses %}
+        <div>
+			<h3>{{ course.code }} - {{ course.name }}</h3>
+
+            <p>Section: {{ course.section }}</p>
+            <p>Slot: {{ course.slot }}</p>
+            <p>Segment: {{ course.segment }}</p>
+            <p>Classroom: {{ course.classroom }}</p>
+            <p>Type: {{ course.type }}</p>
+			<p>Instructors: {{ course.instructors }}</p>
+			<p>Batches: {{ course.batches | join(", ") }}</p>
+        </div>
+        <hr>
+    {% endfor %}
+
+</body>
+</html>

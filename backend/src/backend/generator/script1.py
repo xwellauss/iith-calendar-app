@@ -74,7 +74,7 @@ with open(f"{output_dir}/calender.json", "w", encoding="utf-8") as file:
 """
 
 
-pdf_path = "docs/2026-jul-nov/academic_calendar.pdf"
+pdf_path = "docs/2026-jul-nov/calendar.pdf"
 
 doc = pymupdf.open(pdf_path)
 
@@ -221,9 +221,12 @@ semester_id = calendar_data["semester_id"]
 output_dir = Path("semesters") / semester_id
 output_dir.mkdir(parents=True, exist_ok=True)
 
-output_path = output_dir / "calender.json"
+output_path = output_dir / "calendar.json"
 
-with open(output_path, "w", encoding="utf-8") as file:
-    json.dump(calendar_data, file, indent=4)
+def generate_json():
+    with open(f"{output_dir}/calendar.json", "w", encoding="utf-8") as file:
+        json.dump(calendar_data, file, indent=4)
 
-print(f"Calendar saved to {output_path}")
+
+if __name__ == "__main__":
+    generate_json()
