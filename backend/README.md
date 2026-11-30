@@ -2,4 +2,7 @@
 
 Backend for the IITH Calender App
 
-Aim is to convert all dates, schedules, timetables into json schemas, which can later be used to generate ics files or by some other frontend.
+For each semester, put the source files in `docs/<semester_id>/` (e.g. `docs/2026-jul-nov/`). Outputs go to `semesters/<semester_id>/`.
+
+## TODO
+Add more README
