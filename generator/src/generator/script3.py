@@ -26,7 +26,7 @@ year = int(semester_id[:4])
 pdf_path = f"./docs/{semester_id}/calendar.pdf"
 page_no = 2
 
-output_dir = Path(f'semesters/{semester_id}')
+output_dir = Path(f'data/semesters/{semester_id}')
 output_dir.mkdir(parents=True, exist_ok=True)
 
 

@@ -9,7 +9,14 @@ import json
 from datetime import date, timedelta
 from pathlib import Path
 
-def get_calender(semester_id):
+GENERATOR_DIR = Path(__file__).resolve().parents[2]
+
+OUT_DIRS = [
+    GENERATOR_DIR / "data" / "semesters",
+    GENERATOR_DIR.parent / "backend" / "data" / "semesters"
+]
+
+def get_calendar(semester_id):
     not_allowed_dates = []
 
     holidays = []
@@ -79,11 +86,15 @@ def get_calender(semester_id):
     return calendar_data
 
 def generate_json(semester_id):
-    output_dir = Path(f'semesters/{semester_id}')
-    output_dir.mkdir(parents=True, exist_ok=True)
+    calendar = get_calendar(semester_id)
 
-    with open(f"{output_dir}/calendar.json", "w", encoding="utf-8") as file:
-        json.dump(get_calender(semester_id), file, indent=4)
+    for d in OUT_DIRS:
+        output_dir = Path(d / semester_id)
+        output_dir.mkdir(parents=True, exist_ok=True)
+
+        with open(f"{output_dir}/calendar.json", "w", encoding="utf-8") as file:
+            json.dump(calendar, file, indent=4)
+
 
 def main():
     semester_id = input("Enter Semester ID (YYYY-SM-EM): ")

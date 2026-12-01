@@ -3,6 +3,18 @@ Course extractor from timetable spreadsheets
 
 *Used Claude for the Regex stuff*
 
+{
+    "course_id": CS1010
+    "code": "CS1010",
+    "name": "Discreet Math for CS",
+    "slot": "A",
+    "segment": "1-6",
+    "classroom": "...",
+    "instructors": [],
+    "section": "A",
+    "batches": [],
+    "type": "theory/lab"
+}
 """
 
 import re
@@ -10,9 +22,14 @@ import json
 import pandas as pd
 from pathlib import Path
 
-semester_id = input("Enter Semester ID (YYYY-SM-EM): ")
+GENERATOR_DIR = Path(__file__).resolve().parents[2]
 
-tt_list = [
+OUT_DIRS = [
+    GENERATOR_DIR / "data" / "semesters",
+    GENERATOR_DIR.parent / "backend" / "data" / "semesters"
+]
+
+TT_LIST = [
     "common_courses_tt.xlsx",
 ]
 
@@ -22,21 +39,6 @@ def clean_segment(value):
     m = re.fullmatch(r"(\d)\s*-?\s*(\d)(?:\.0)?", str(value).strip())
     return f"{m.group(1)}-{m.group(2)}" if m else None
 
-
-"""
-{
-    "course_id": 1
-    "code": "CS1010",
-    "name": "Discreet Math for CS",
-    "slot": "A",
-    "segment": "1-6",
-    "room": "...",
-    "instructors": [],
-    "section": "A",
-    "batches": [],
-    "type": "theory/lab"
-}
-"""
 
 def get_courses(semester_id):
     input_dir_path = f"docs/{semester_id}"
@@ -49,9 +51,9 @@ def get_courses(semester_id):
     courses = []
     seen_ids = set()
 
-    for tt in tt_list:
+    for tt in TT_LIST:
         file_path = f"{input_dir_path}/{tt}"
-        df = pd.read_excel(file_path)
+        df = pd.read_excel(file_path, dtype=str).fillna("")
         df.columns = [str(c).strip() for c in df.columns]
 
         for _, row in df.iterrows():
@@ -112,12 +114,17 @@ def get_courses(semester_id):
 
 
 def generate_json(semester_id):
-    output_dir_path = f'semesters/{semester_id}'
-    output_dir = Path(output_dir_path)
-    output_dir.mkdir(parents=True, exist_ok=True)
+    courses = get_courses(semester_id)
 
-    with open(f"{output_dir}/courses.json", "w", encoding="utf-8") as file:
-        json.dump(get_courses(semester_id), file, indent=4)
+    for d in OUT_DIRS:
+        output_dir = Path(d / semester_id)
+        output_dir.mkdir(parents=True, exist_ok=True)
+
+        with open(f"{output_dir}/courses.json", "w", encoding="utf-8") as file:
+            json.dump(courses, file, indent=4)
+        
+        print(f"Wrote {len(courses)} courses to {output_dir}/courses.json")
+
 
 def main():
     semester_id = input("Enter Semester ID (YYYY-SM-EM): ") 
