@@ -150,10 +150,12 @@
 
     </div>
 
-    <button onclick="showSelected()">Continue</button>
+    <button type="submit">Continue</button>
 	</form>
 
     <script>
+		const form = document.querySelector("form");
+
         // Highlight selected cards
         document.querySelectorAll(".course-card").forEach(card => {
             const checkbox = card.querySelector("input");
@@ -163,26 +165,12 @@
             });
         });
 
-        function showSelected() {
-            const selected = [
-                ...document.querySelectorAll(
-                    'input[name="courses"]:checked'
-                )
-            ].map(input => input.value);
-
-            console.log("Selected courses:", selected);
-            alert(`Selected ${selected.length} courses. Check the console.`);
-        }
-
-		document.querySelector("form").addEventListener("submit", () => {
-			document.querySelectorAll('input[type="checkbox"]').forEach(box => {
-				box.checked = false;
-			});
-
-			setTimeout(() => {
-            	window.location.reload();
-        	}, 2000);
-		});
+		form.addEventListener("submit", () => {
+            setTimeout(() => {
+                form.reset();
+                document.querySelectorAll(".course-card").forEach(c => c.classList.remove("selected"));
+            }, 100);
+        });
     </script>
 </body>
 </html>

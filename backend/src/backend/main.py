@@ -4,33 +4,23 @@ from fastapi import FastAPI, HTTPException, Request, Form
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import Response, HTMLResponse, JSONResponse
 from fastapi.templating import Jinja2Templates
-from backend.generator.ics import generate_ics
+from .ics import generate_ics
 
 app = FastAPI()
 
-app.mount("/static", StaticFiles(directory="static"), name="static")
-
 BASE_DIR = Path(__file__).resolve().parents[2]
-SEMESTERS_DIR = BASE_DIR / "semesters"
+
+
+app.mount("/static", StaticFiles(directory=BASE_DIR / "static"), name="static")
+
+SEMESTERS_DIR = BASE_DIR / "data/semesters"
 templates = Jinja2Templates(directory=BASE_DIR / "templates")
 
 def list_semester_ids() -> list[str]:
-    if not SEMESTERS_DIR.is_dir():
-        return []
-
-    return sorted(entry.name for entry in SEMESTERS_DIR.iterdir() if entry.is_dir() and not entry.name.startswith("."))
-
-def get_semester_dir(semester_id: str) -> Path:
-    if Path(semester_id).name != semester_id or semester_id in {".", ".."}:
-        raise HTTPException(status_code=404, detail=f"Semester '{semester_id}' not found")
-
-    semester_dir = SEMESTERS_DIR / semester_id
-    if not semester_dir.is_dir():
-        raise HTTPException(status_code=404, detail=f"Semester '{semester_id}' not found")
-    return semester_dir
+    return sorted(p.name for p in SEMESTERS_DIR.iterdir())
 
 def load_json(semester_id: str, filename: str):
-    file_path = get_semester_dir(semester_id) / filename
+    file_path = SEMESTERS_DIR / semester_id / filename
 
     if not file_path.is_file():
         raise HTTPException(status_code=404, detail=f"{filename} not found for semester '{semester_id}'")
@@ -60,7 +50,9 @@ async def list_semesters(request: Request):
 
 @app.get("/semesters/{semester_id}", response_class=HTMLResponse)
 async def semester(request: Request, semester_id: str):
-    semester_dir = get_semester_dir(semester_id)
+    semester_dir = SEMESTERS_DIR / semester_id
+    if not semester_dir.is_dir():
+        raise HTTPException(status_code=404, detail=f"Semester '{semester_id}' not found")
 
     sub_links = [
         {
@@ -76,7 +68,7 @@ async def semester(request: Request, semester_id: str):
     ]
     return templates.TemplateResponse(request=request, name="semester.html", context={"semester_id": semester_id, "sub_links": sub_links})
 
-@app.get("/semesters/{semester_id}/courses")
+@app.get("/semesters/{semester_id}/courses", response_class=HTMLResponse)
 async def courses(request: Request, semester_id: str):
     courses_data = load_json(semester_id, "courses.json") 
 
@@ -90,10 +82,10 @@ async def select_courses(semester_id: str, selected: list[str] = Form(default=[]
 
     ics_data = generate_ics(semester_id, selected_courses)
 
-    return Response(content=ics_data, media_type="text/calendar", headers={"Content-Disposition": f'attachment; filename="timetable.ics"'})
+    return Response(content=ics_data, media_type="text/calendar", headers={"Content-Disposition": 'attachment; filename="timetable.ics"'})
 
-@app.get("/semesters/{semester_id}/calendar")
-async def calender(request: Request, semester_id: str):
+@app.get("/semesters/{semester_id}/calendar", response_class=HTMLResponse)
+async def calendar(request: Request, semester_id: str):
     calendar_data = load_json(semester_id, "calendar.json")
 
     return templates.TemplateResponse(request=request, name="calendar.html", context={"calendar": calendar_data})

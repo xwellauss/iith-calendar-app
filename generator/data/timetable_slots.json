@@ -1,0 +1,286 @@
+{
+	"version": 1,
+	"timezone": "Asia/Kolkata",
+	"slots": {
+		"A": [
+		{
+			"day": "Monday",
+			"start": "09:00",
+			"end": "09:55"
+		},
+		{
+			"day": "Wednesday",
+			"start": "11:00",
+			"end": "11:55"
+		},
+		{
+			"day": "Thursday",
+			"start": "10:00",
+			"end": "10:55"
+		}
+		],
+		"B": [
+		{
+			"day": "Monday",
+			"start": "10:00",
+			"end": "10:55"
+		},
+		{
+			"day": "Wednesday",
+			"start": "09:00",
+			"end": "09:55"
+		},
+		{
+			"day": "Thursday",
+			"start": "11:00",
+			"end": "11:55"
+		}
+		],
+		"C": [
+		{
+			"day": "Monday",
+			"start": "11:00",
+			"end": "11:55"
+		},
+		{
+			"day": "Wednesday",
+			"start": "10:00",
+			"end": "10:55"
+		},
+		{
+			"day": "Thursday",
+			"start": "09:00",
+			"end": "09:55"
+		}
+		],
+		"D": [
+		{
+			"day": "Monday",
+			"start": "12:00",
+			"end": "12:55"
+		},
+		{
+			"day": "Tuesday",
+			"start": "09:00",
+			"end": "09:55"
+		},
+		{
+			"day": "Friday",
+			"start": "11:00",
+			"end": "11:55"
+		}
+		],
+		"E": [
+		{
+			"day": "Tuesday",
+			"start": "10:00",
+			"end": "10:55"
+		},
+		{
+			"day": "Thursday",
+			"start": "12:00",
+			"end": "12:55"
+		},
+		{
+			"day": "Friday",
+			"start": "09:00",
+			"end": "09:55"
+		}
+		],
+		"F": [
+		{
+			"day": "Tuesday",
+			"start": "11:00",
+			"end": "11:55"
+		},
+		{
+			"day": "Wednesday",
+			"start": "14:30",
+			"end": "15:55"
+		},
+		{
+			"day": "Friday",
+			"start": "10:00",
+			"end": "10:55"
+		}
+		],
+		"G": [
+		{
+			"day": "Tuesday",
+			"start": "12:00",
+			"end": "12:55"
+		},
+		{
+			"day": "Wednesday",
+			"start": "12:00",
+			"end": "12:55"
+		},
+		{
+			"day": "Friday",
+			"start": "12:00",
+			"end": "12:55"
+		}
+		],
+		"FN1": [
+		{
+			"day": "Monday",
+			"start": "09:00",
+			"end": "11:55"
+		}
+		],
+		"FN2": [
+		{
+			"day": "Tuesday",
+			"start": "09:00",
+			"end": "11:55"
+		}
+		],
+		"FN3": [
+		{
+			"day": "Wednesday",
+			"start": "09:00",
+			"end": "11:55"
+		}
+		],
+		"FN4": [
+		{
+			"day": "Thursday",
+			"start": "09:00",
+			"end": "11:55"
+		}
+		],
+		"FN5": [
+		{
+			"day": "Friday",
+			"start": "09:00",
+			"end": "11:55"
+		}
+		],
+
+		"P": [
+		{
+			"day": "Monday",
+			"start": "14:30",
+			"end": "15:55"
+		},
+		{
+			"day": "Thursday",
+			"start": "16:00",
+			"end": "17:25"
+		}
+		],
+		"Q": [
+		{
+			"day": "Monday",
+			"start": "16:00",
+			"end": "17:25"
+		},
+		{
+			"day": "Thursday",
+			"start": "14:30",
+			"end": "15:55"
+		}
+		],
+		"R": [
+		{
+			"day": "Tuesday",
+			"start": "14:30",
+			"end": "15:55"
+		},
+		{
+			"day": "Friday",
+			"start": "16:00",
+			"end": "17:25"
+		}
+		],
+		"S": [
+		{
+			"day": "Tuesday",
+			"start": "16:00",
+			"end": "17:25"
+	
+		},
+		{
+			"day": "Friday",
+			"start": "14:30",
+			"end": "15:55"
+		}
+		],
+		"AN1": [
+		{
+			"day": "Monday",
+			"start": "14:30",
+			"end": "17:25"
+		}
+		],
+		"AN2": [
+		{
+			"day": "Tuesday",
+			"start": "14:30",
+			"end": "17:25"
+		}
+		],
+		"AN4": [
+		{
+			"day": "Thursday",
+			"start": "14:30",
+			"end": "17:25"
+		}
+		],
+		"AN5": [
+		{
+			"day": "Friday",
+			"start": "14:30",
+			"end": "17:25"
+		}
+		],
+		"W": [
+		{
+			"day": "Monday",
+			"start": "18:00",
+			"end": "19:25"
+		},
+		{
+			"day": "Thursday",
+			"start": "18:00",
+			"end": "19:25"
+		}
+		],
+		"X": [
+		{
+			"day": "Monday",
+			"start": "19:30",
+			"end": "21:00"
+		},
+		{
+			"day": "Thursday",
+			"start": "19:30",
+			"end": "21:00"
+		}
+		],
+		"Y": [
+		{
+			"day": "Tuesday",
+			"start": "18:00",
+			"end": "19:25"
+		},
+		{
+			"day": "Friday",
+			"start": "18:00",
+			"end": "19:25"
+		}
+		],
+		"Z": [
+		{
+			"day": "Tuesday",
+			"start": "19:30",
+			"end": "21:00"
+		},
+		{
+			"day": "Friday",
+			"start": "19:30",
+			"end": "21:00"	
+		}
+		]
+	}
+}

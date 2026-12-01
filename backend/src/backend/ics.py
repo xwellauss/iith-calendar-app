@@ -2,12 +2,15 @@ import json
 from icalendar import Calendar, Event
 from datetime import datetime, date, time, timedelta, timezone
 from zoneinfo import ZoneInfo
+from pathlib import Path
+
+DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 
 def generate_ics(semester_id, selected_courses):
-    with open("semesters/timetable_slots.json", "r", encoding="utf-8") as f:
+    with open(DATA_DIR / "timetable_slots.json", "r", encoding="utf-8") as f:
         tt_template = json.load(f)
 
-    with open(f"semesters/{semester_id}/calendar.json", "r", encoding="utf-8") as f:
+    with open(DATA_DIR / "semesters" / semester_id / "calendar.json", "r", encoding="utf-8") as f:
         acad_cal = json.load(f)
 
     cal = Calendar()
@@ -20,10 +23,7 @@ def generate_ics(semester_id, selected_courses):
 
     breaks = [(date.fromisoformat(b["start_date"]), date.fromisoformat(b["end_date"])) for b in acad_cal["breaks"]]
 
-    weekdays = {
-        "Monday": 0, "Tuesday": 1, "Wednesday": 2,
-        "Thursday": 3, "Friday": 4
-    }
+    weekdays = {"Monday": 0, "Tuesday": 1, "Wednesday": 2, "Thursday": 3, "Friday": 4}
 
 
     for course in selected_courses:
@@ -61,6 +61,5 @@ def generate_ics(semester_id, selected_courses):
                     current += timedelta(days=1)
 
         slot = course["slot"]
-
 
     return cal.to_ical().decode()
