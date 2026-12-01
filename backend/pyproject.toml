@@ -30,6 +30,9 @@ build-backend = "uv_build"
 [tool.fastapi]
 entrypoint = "src.backend.main:app"
 
+[tool.vercel]
+entrypoint = "src.backend.main:app"
+
 [tool.pyright]
 venvPath = "."
 venv = ".venv"
