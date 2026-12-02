@@ -7,7 +7,7 @@
         "slot": "B",
         "segment": "5-6",
         "classroom": "LHC-5",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "CSB25",
@@ -30,7 +30,7 @@
         "slot": "A",
         "segment": "5-6",
         "classroom": "LHC-13",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "CHB25",
@@ -50,7 +50,7 @@
         "slot": "C",
         "segment": "1-4",
         "classroom": "LHC-3",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "BTB25",
@@ -66,7 +66,7 @@
         "slot": "G",
         "segment": "1-2",
         "classroom": "LHC-1",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "BTB25",
@@ -81,7 +81,7 @@
         "slot": "Q",
         "segment": "1-6",
         "classroom": "LHC-10",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "BTB24",
@@ -96,7 +96,7 @@
         "slot": "B",
         "segment": "1-4",
         "classroom": "LHC-1",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "COB23"
@@ -110,7 +110,7 @@
         "slot": "C",
         "segment": "1-6",
         "classroom": "LHC-4",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "AIB25",
@@ -126,7 +126,7 @@
         "slot": "Q",
         "segment": "5-6",
         "classroom": "LHC-4",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "COB24",
@@ -173,7 +173,7 @@
         "slot": "P",
         "segment": "1-4",
         "classroom": "LHC-4",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "CSB25",
@@ -192,7 +192,7 @@
         "slot": "Q",
         "segment": "1-4",
         "classroom": "LHC-5",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "CEB25",
@@ -213,7 +213,7 @@
         "slot": "AN2",
         "segment": "1-6",
         "classroom": "Chemistry Lab",
-        "instructors": "nan",
+        "instructors": "",
         "type": "lab",
         "batches": [
             "EPB24"
@@ -227,7 +227,7 @@
         "slot": "C",
         "segment": "1-6",
         "classroom": "LHC-12",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "COB25",
@@ -244,7 +244,7 @@
         "slot": "C",
         "segment": "1-6",
         "classroom": "LHC-14",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "AIB23",
@@ -278,7 +278,7 @@
         "slot": "A",
         "segment": "3-6",
         "classroom": "LHC-6",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "AIB25",
@@ -299,7 +299,7 @@
         "slot": "B",
         "segment": "3-6",
         "classroom": "LHC-13",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "CEB25",
@@ -318,7 +318,7 @@
         "slot": "D",
         "segment": "1-4",
         "classroom": "LHC-4",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "BMB25",
@@ -336,7 +336,7 @@
         "slot": "Wed 3:30-6:30 pm",
         "segment": "1-6",
         "classroom": "LHC-6",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "CEB25",
@@ -354,7 +354,7 @@
         "slot": "AN2",
         "segment": "1-6",
         "classroom": "LHC-1",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "EE_IDTB24"
@@ -422,7 +422,7 @@
         "slot": "M5",
         "segment": "1-6",
         "classroom": "FabLab",
-        "instructors": "nan",
+        "instructors": "",
         "type": "lab",
         "batches": [
             "CEB25"
@@ -436,7 +436,7 @@
         "slot": "AN2",
         "segment": "1-6",
         "classroom": "FabLab",
-        "instructors": "nan",
+        "instructors": "",
         "type": "lab",
         "batches": [
             "ICB24",
@@ -451,7 +451,7 @@
         "slot": "AN5",
         "segment": "1-6",
         "classroom": "FabLab",
-        "instructors": "nan",
+        "instructors": "",
         "type": "lab",
         "batches": [
             "MEB25"
@@ -465,7 +465,7 @@
         "slot": "AN1",
         "segment": "1-6",
         "classroom": "FabLab",
-        "instructors": "nan",
+        "instructors": "",
         "type": "lab",
         "batches": [
             "DESB25"
@@ -519,7 +519,7 @@
         "slot": "G",
         "segment": "3-6",
         "classroom": "LHC-6",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "CEB25",
@@ -539,7 +539,7 @@
         "slot": "G",
         "segment": "3-6",
         "classroom": "LHC-13",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "MEB25",
@@ -556,7 +556,7 @@
         "slot": "B",
         "segment": "1-2",
         "classroom": "LHC-6",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "AIB25",
@@ -577,7 +577,7 @@
         "slot": "A",
         "segment": "1-2",
         "classroom": "LHC-13",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "CEB25",
@@ -596,7 +596,7 @@
         "slot": "B",
         "segment": "3-4",
         "classroom": "LHC-6",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "AIB25",
@@ -617,7 +617,7 @@
         "slot": "A",
         "segment": "3-4",
         "classroom": "LHC-13",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "CEB25",
@@ -636,7 +636,7 @@
         "slot": "D",
         "segment": "1-2",
         "classroom": "LHC-6",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "BMB24",
@@ -657,7 +657,7 @@
         "slot": "D",
         "segment": "3-4",
         "classroom": "LHC-6",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "BMB24",
@@ -677,7 +677,7 @@
         "slot": "D",
         "segment": "5-6",
         "classroom": "LHC-1",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "AIB24",
@@ -692,7 +692,7 @@
         "slot": "F",
         "segment": "1-6",
         "classroom": "LHC-3",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "CSB24",
@@ -707,7 +707,7 @@
         "slot": "A",
         "segment": "1-6",
         "classroom": "LHC-2",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "AIB23",
@@ -788,7 +788,7 @@
         "slot": "S",
         "segment": "1-6",
         "classroom": "LHC-9",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "MEB24"
@@ -802,7 +802,7 @@
         "slot": "F",
         "segment": "1-6",
         "classroom": "A-119",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "CHB24",
@@ -818,7 +818,7 @@
         "slot": "E",
         "segment": "3-6",
         "classroom": "LHC-3",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "ESB25",
@@ -833,7 +833,7 @@
         "slot": "Q",
         "segment": "1-2",
         "classroom": "LHC-3",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "ESB25",
@@ -848,7 +848,7 @@
         "slot": "S",
         "segment": "3-6",
         "classroom": "LHC-2",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "COB24",
@@ -863,7 +863,7 @@
         "slot": "G",
         "segment": "1-6",
         "classroom": "LHC-3",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "CSEM25",
@@ -878,7 +878,7 @@
         "slot": "Q",
         "segment": "1-6",
         "classroom": "LHC-2",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "AIM25",
@@ -908,7 +908,7 @@
         "slot": "C",
         "segment": "1-6",
         "classroom": "LHC-6",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "AIM25",
@@ -924,7 +924,7 @@
         "slot": "C",
         "segment": "5-6",
         "classroom": "LHC-2",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "MSMEB25",
@@ -939,7 +939,7 @@
         "slot": "P",
         "segment": "1-6",
         "classroom": "LHC-1",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "COB23",
@@ -954,7 +954,7 @@
         "slot": "E",
         "segment": "1-4",
         "classroom": "LHC-1",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "COB25",
@@ -1015,7 +1015,7 @@
         "slot": "D",
         "segment": "1-6",
         "classroom": "LHC-13",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "AIB23",

@@ -82,7 +82,7 @@
         "slot": "X (Wed 4 - 7 pm)",
         "segment": "1-6",
         "classroom": "LHC-5",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "DESB23",
@@ -350,7 +350,7 @@
         "slot": "A",
         "segment": "3-4",
         "classroom": "LHC-4",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "BMB24",
@@ -785,7 +785,7 @@
         "slot": "D",
         "segment": "1-6",
         "classroom": "LHC-4",
-        "instructors": "nan",
+        "instructors": "",
         "type": "theory",
         "batches": [
             "EEB24",

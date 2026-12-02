@@ -90,3 +90,6 @@ async def calendar(request: Request, semester_id: str):
 
     return templates.TemplateResponse(request=request, name="calendar.html", context={"calendar": calendar_data})
 
+@app.exception_handler(404)
+async def not_found(request: Request, exc):
+    return templates.TemplateResponse(request=request, name="404.html", status_code=404)
